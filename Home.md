@@ -9,6 +9,7 @@ Map data retrieved from Miami Transit website.
 * Show all live bus locations and update as buses move
 
 ## Server
+* Set up Heroku
 * Provide proxy to get around cross-site scripting limitation
 * Cache data from the Miami Transit website
 * Send data to client in easy to display format (JSON)
