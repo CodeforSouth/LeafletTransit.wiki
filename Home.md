@@ -19,3 +19,13 @@ Map data retrieved from Miami Transit website.
 * Show routes and their colors.
 * Show bus stops.
 
+# Resources
+
+#### Buses
+http://www.miamidade.gov/transit/WebServices/Buses/?BusID=
+
+#### Bus Routes
+http://www.miamidade.gov/transit/WebServices/BusRoutes/?RouteID=
+
+#### Bus Stops
+http://www.miamidade.gov/transit/WebServices/BusRouteStops/?RouteID=302&Dir=Northbound
