@@ -1,4 +1,4 @@
-# Resources
+## Overview
 
 Contains various resources to give background information for Miami-Dade Transit.
 
@@ -9,6 +9,7 @@ Contains various resources to give background information for Miami-Dade Transit
 #### Clever Devices
 * Awarded contract around April 16, 2014
 * Official proposal from Miami-Dade County ([PDF link - 317 pages](http://www.miamidade.gov/govaction/legistarfiles/Matters/Y2013/131885.pdf))
+* Final price schedule ([PDF link](https://www.miamidade.gov/DPMww/ProcurementNAS/pdf_files/RFP808/Contract_808_Ex_8-Price_Schedule_8-9-13.pdf))
 * Won proposal over other vendors such as INDRA USA, Strategic Mapping, Trapeze Software, INIT Innovations in Transportation, and IVU Traffic Technologies AG.
 * News coverage from Miami Today ([link](http://www.miamitodaynews.com/2013/10/23/bus-tracking-system-rolling/))
 
