@@ -9,7 +9,7 @@ Contains various resources to give background information for Miami-Dade Transit
 #### Clever Devices
 * Awarded contract around April 16, 2014
 * Official proposal from Miami-Dade County ([PDF link - 317 pages](http://www.miamidade.gov/govaction/legistarfiles/Matters/Y2013/131885.pdf))
-* Won proposal from other vendors such as [ISR Transit](http://www.isrtransit.com), INDRA USA, Strategic Mapping, Trapeze Software, INIT Innovations in Transportation, and IVU Traffic Technologies AG.
+* Won proposal over other vendors such as INDRA USA, Strategic Mapping, Trapeze Software, INIT Innovations in Transportation, and IVU Traffic Technologies AG.
 * News coverage from Miami Today ([link](http://www.miamitodaynews.com/2013/10/23/bus-tracking-system-rolling/))
 
 ## South Florida Regional Transportation Authority
